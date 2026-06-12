@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data (large files are not committed; see scripts/download_data.py)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Build / distribution artifacts (zips, packaged bundles)
+dist/
+
+# Models & artifacts (ignore stray binaries everywhere...)
+*.h5
+*.keras
+*.joblib
+*.pkl
+# ...but DO commit the trained models + result tables under ml/artifacts/ (Deliverable 3)
+!ml/artifacts/
+!ml/artifacts/*.joblib
+
+# Reports
+reports/generated/*
+!reports/generated/.gitkeep
+PROJECT_STATUS.md
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+
+# Env & IDE
+.env
+.env.local
+.idea/
+.vscode/
+*.log
+.DS_Store
